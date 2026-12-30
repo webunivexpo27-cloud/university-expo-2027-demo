@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import type { PointerEvent } from 'react';
 import { Link } from '@inertiajs/react';
 import { UNIVERSITIES } from '@/data/universities';
+import UniversityMascot from '@/components/university-mascot';
 
 const TOTAL = UNIVERSITIES.length;
 const STEP = 200;
@@ -157,6 +158,7 @@ export default function ExploreUniversity() {
                 </div>
 
                 {/* TOMBOL LIHAT SEMUA */}
+                <UniversityMascot />
                 <Link
                     href="/universities"
                     className="mt-10 inline-block rounded-lg bg-[#ffe34d] px-12 py-3 font-semibold text-[#0b1250] shadow-lg hover:bg-yellow-300"

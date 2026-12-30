@@ -72,7 +72,7 @@ export default function TimelineMascot() {
                 onClick={() => setJumping(true)}
                 onAnimationEnd={() => setJumping(false)}
             >
-                <img src="/images/ornaments/mascot.png" alt="" draggable={false} />
+                <img src="/images/hero/mascot.png" alt="" draggable={false} />
             </button>
         </div>
     );

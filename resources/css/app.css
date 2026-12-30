@@ -659,7 +659,7 @@
     position: absolute;
     z-index: 2;
 
-    top: -160px;
+    top: -90px;
     left: 5%;
 
     width: clamp(100px, 16vw, 220px);
